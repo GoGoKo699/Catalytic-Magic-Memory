@@ -22,6 +22,14 @@ Here $`\epsilon`$ is state infidelity. The factory is deterministic, uses ideal 
 
 The lower bound is the contribution developed here. The upper construction combines [Wills–Hsieh–Yamasaki batch distillation](references/related-work.md#why2025) with [Fang–Liu catalytic conversion](references/related-work.md#fl2026). The target-overlap identities are due to [Bravyi and collaborators](references/related-work.md#b2019).
 
+## Run the stationary CCZ factory
+
+1. **Select the batch.** Given a fixed below-threshold CCZ source and a target infidelity, [choose the code](science/construction.md#6-choosing-a-batch-for-every-target-accuracy). Its [inherited batch circuit](science/construction.md#2-the-inherited-batch-protocol) consumes `K` noisy CCZ states and returns `M` outputs using the code and its measurement-dependent corrections. Fix the fresh block size `r = 24C`, where `C` is the chosen CCZ conversion cost. Pad each distilled output with free stabilizer registers to the same `3r`-qubit size as a raw block.
+2. **Initialize the buffer and flag.** Draw a uniform classical phase `i` from 1 through `M`. [Run the batch once](science/resources.md#2-exact-initialization-from-the-same-noisy-source), keep its first `M − i` outputs with padding, and put `i − 1` independent raw blocks in front. Retain the phase with these `M − 1` blocks. The preparation uses only the same noisy CCZ source and free operations.
+3. **Apply one call.** Prepend a fresh independent block of `r` noisy CCZ states. When the flag is `M`, discard the excess raw inputs above `K`, run the batch to produce `M` padded outputs and reset the flag to 1. Otherwise advance the flag without distilling. In both cases emit the last block with its padding removed, retaining the other blocks and the updated flag. [The cycle](science/construction.md#one-call) emits one approximate CCZ state on every call without postselection.
+
+Exact return holds for the complete buffer-and-flag marginal. The emitted registers can remain correlated. [Charge separately](science/resources.md#1-resource-ledger) the startup copies, padded quantum buffer, classical flag, batch gates and decoding time on wraparound, and any routing cost.
+
 ## Why repetition reveals the memory cost
 
 Let the fresh input satisfy $`\chi\ge w\sigma_0`$, where $`\sigma_0`$ is free and $`w>0`$. After $`L`$ nominal reuses, the joint output has infidelity at most $`L\epsilon`$ to the product target, even when its components are correlated.

@@ -60,7 +60,7 @@ copies to produce $`\tau`$, and the first call consumes $`r`$ further
 copies. Padding any unused budget by discarded copies makes their
 composition, followed by catalyst discard, a free channel on
 $`\rho^{\otimes(J+r)}`$. If $`\rho\succeq p\sigma_0`$ with normalized
-free $`\sigma_0`$ and $`0<p<1`$, its all-free comparison output is
+free $`\sigma_0`$ and $`0\lt p<1`$, its all-free comparison output is
 normalized and has target overlap at most $`b_1`$. Testing the failure
 projector gives
 

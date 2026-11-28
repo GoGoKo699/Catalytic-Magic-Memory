@@ -95,7 +95,7 @@ The source condition is the operator inequality
 \qquad
 \sigma_{0,A}\in\mathrm{STAB}(A),
 \qquad
-0<w\le 1,
+0\lt w\le 1,
 \qquad\text{(M3)}
 ```
 

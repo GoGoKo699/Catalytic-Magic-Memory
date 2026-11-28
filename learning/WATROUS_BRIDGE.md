@@ -116,7 +116,7 @@ construction uses physical stabilizer operations.
 
 A positive free component is the operator inequality
 $`\chi\succeq w\sigma_0`$, for a normalized free state $`\sigma_0`$.
-For $`0<w<1`$, it means that
+For $`0\lt w<1`$, it means that
 $`\chi=w\sigma_0+(1-w)\eta`$ for another density operator $`\eta`$.
 The factory is not given a label identifying either component. This is an
 analytical decomposition, not a heralded free-input event.
@@ -288,7 +288,7 @@ Define $`b_L`$ as the maximum target overlap of a free joint state.
 The counterfactual state passes with probability at least
 $`1-\delta_L`$, while every free comparison state passes with probability
 at most $`b_L`$. Binary relative entropy converts that separation into a
-resource cost. For $`\delta_L\le1/2`$ and $`b_L\le f^L`$ with $`0<f<1`$, the
+resource cost. For $`\delta_L\le1/2`$ and $`b_L\le f^L`$ with $`0\lt f<1`$, the
 [finite theorem](../science/converse.md#theorem-1-finite-catalyst-resource-bound)
 gives
 
