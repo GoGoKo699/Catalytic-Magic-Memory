@@ -25,7 +25,7 @@ where $`\psi_B=|\psi\rangle\langle\psi|`$ is pure. Suppose that
 \qquad
 \sigma_{0,A}\in\mathrm{STAB}(A),
 \qquad
-0<w\le1.
+0\lt w\le1.
 \qquad\text{(2)}
 ```
 
@@ -98,7 +98,7 @@ R\ge d_2(1-\delta_L\Vert f^L).
 \qquad\text{(8)}
 ```
 
-The hypotheses of (5) and (6) differ. In particular, (6) remains valid if $`1-\delta_L<b_L`$, although its right-hand side may then be uninformative. One may always combine any displayed lower bound with $`R\ge0`$.
+The hypotheses of (5) and (6) differ. In particular, (6) remains valid if $`1-\delta_L\lt b_L`$, although its right-hand side may then be uninformative. One may always combine any displayed lower bound with $`R\ge0`$.
 
 ## 2. Sequential reuse preserves every nominal output guarantee
 

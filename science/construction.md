@@ -43,7 +43,7 @@ The eight states $`Z^{\mathbf b}|\psi\rangle`$ form an orthonormal basis. This r
 **Upper-bound statement.** Let $`C`$ be the fixed CCZ conversion cost defined below, and suppose
 
 ```math
-0<p<p_*,
+0\lt p\lt p_*,
 \qquad
 p_*=\frac{1}{236eC}.
 ```
@@ -178,7 +178,7 @@ Using $`\binom Ns\le(eN/s)^s`$ in (1),
 \qquad\text{(2)}
 ```
 
-The condition $`p<p_*`$ is precisely what makes $`\beta`$ positive. This is an exponential upper bound with a fixed positive exponent at every fixed permitted source state.
+The condition $`p\lt p_*`$ is precisely what makes $`\beta`$ positive. This is an exponential upper bound with a fixed positive exponent at every fixed permitted source state.
 
 For each marginal $`\eta_j`$ of $`\eta_M`$,
 
@@ -288,7 +288,7 @@ Place one fresh block $`\zeta`$ to the left of the catalyst's quantum blocks. Th
 
 Conditioned on the classical flag:
 
-1. If $`i<M`$, leave the quantum blocks unchanged.
+1. If $`i\lt M`$, leave the quantum blocks unchanged.
 2. If $`i=M`$, apply $`\widehat{\mathcal B}_g`$ to the $`M`$ blocks.
 3. Replace the flag $`i`$ by $`i+1`$, with $`M`$ replaced by $`1`$.
 4. Emit the last quantum block, remove its free padding, and retain the first $`M-1`$ blocks and the flag as the catalyst.
@@ -407,7 +407,7 @@ g_3,\,
 \right\}
 ```
 
-and choose the first $`i\ge3`$ with $`g_i\ge G_\epsilon`$. The sequence diverges, so this choice exists. If $`i>3`$, minimality gives $`g_{i-1}<G_\epsilon`$, and (12) yields $`g_i<34G_\epsilon`$. If $`i=3`$, the same upper bound is immediate. Thus
+and choose the first $`i\ge3`$ with $`g_i\ge G_\epsilon`$. The sequence diverges, so this choice exists. If $`i>3`$, minimality gives $`g_{i-1}\lt G_\epsilon`$, and (12) yields $`g_i<34G_\epsilon`$. If $`i=3`$, the same upper bound is immediate. Thus
 
 ```math
 G_\epsilon\le g_i\le34G_\epsilon,
