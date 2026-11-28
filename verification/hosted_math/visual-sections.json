@@ -1,0 +1,14 @@
+{
+  "README.md": [
+    "Run the stationary CCZ factory"
+  ],
+  "science/construction.md": [
+    "One call",
+    "Joint state after the flag update",
+    "4. One fixed fresh-input budget"
+  ],
+  "science/resources.md": [
+    "2. Exact initialization from the same noisy source",
+    "4. Coherent workspace, gate count, and throughput"
+  ]
+}
